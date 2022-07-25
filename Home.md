@@ -1,0 +1,5 @@
+![image](https://user-images.githubusercontent.com/76401410/180673772-cecad70a-d691-408b-9850-46e86c32681a.png)   
+   
+![image](https://user-images.githubusercontent.com/76401410/180673787-406bd340-f8b9-4f33-8e5a-8f0f7dece8aa.png)   
+
+More Interactions is a mod that adds many small interactions, sometimes that interaction may be between a player and an entity, other times between two seperate entities. Not all interactions have a direct effect on the player, for example, squids targeting baby turtles is an interaction between entities and does not involve the player. Others, like plucking feathers off chickens, are interactions instigated by the player. The goal of this mod is to make the world feel more interactive, by adding interactions in a vanilla style. More Interactions is also very configurable.
